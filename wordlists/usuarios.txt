@@ -1,0 +1,7 @@
+admin
+root
+msfadmin
+user
+guest
+suporte
+teste
